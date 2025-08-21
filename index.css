@@ -1,0 +1,135 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: hsl(0, 0%, 8%);
+  color: hsl(0, 0%, 100%);
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 384px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px;
+  border-radius: 12px;
+  background-color: hsl(0, 0%, 12%);
+  text-align: center;
+}
+
+.profile-image {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  margin-bottom: 24px;
+}
+
+.person-name {
+  font-size: 24px;
+  color: hsl(0, 0%, 100%);
+  margin: 0 0 4px 0;
+  font-weight: 600;
+}
+
+.location {
+  font-size: 14px;
+  color: hsl(75, 94%, 57%);
+  font-weight: 700;
+  margin: 0 0 24px 0;
+}
+
+.bio {
+  font-size: 14px;
+  margin: 0 0 24px 0;
+  color: hsl(0, 0%, 100%);
+  font-weight: 400;
+}
+
+.link {
+  display: block;
+  font-size: 14px;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(0, 0%, 20%);
+  text-decoration: none;
+  margin-bottom: 16px;
+  width: 100%;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 700;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.link:hover,
+.link:focus {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+  outline: none;
+}
+
+.link:focus {
+  outline: 2px solid hsl(75, 94%, 57%);
+  outline-offset: 2px;
+}
+
+.link:last-of-type {
+  margin-bottom: 0;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: hsl(0, 0%, 100%);
+}
+
+.attribution a {
+  color: hsl(75, 94%, 57%);
+  text-decoration: none;
+}
+
+.attribution a:hover,
+.attribution a:focus {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .container {
+    max-width: calc(100% - 100px);
+    margin: 24px;
+    padding: 24px;
+  }
+
+  .profile-image {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+  }
+
+  .person-name {
+    font-size: 22px;
+  }
+}
+
+*:focus {
+  outline: 2px solid hsl(75, 94%, 57%);
+  outline-offset: 2px;
+}
+
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+*:focus-visible {
+  outline: 2px solid hsl(75, 94%, 57%);
+  outline-offset: 2px;
+}
